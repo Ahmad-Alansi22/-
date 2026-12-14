@@ -1,0 +1,6 @@
+{
+  "name": "خطة طيبة 2027",
+  "description": "برنامج متابعة الخطط السنوية والتشغيلية لمستشفى طيبة الاستشاري لعام 2027م وفق بطاقة الأداء المتوازن (BSC) بنوافذ مستقلة لكل إدارة ولكل قسم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

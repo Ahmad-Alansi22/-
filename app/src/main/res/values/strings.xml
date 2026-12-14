@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">خطة طيبة 2027</string>
+    <string name="hospital_full_title">مستشفى طيبة الاستشاري</string>
+    <string name="plan_subtitle_2027">البرنامج التنفيذي لمتابعة الخطط السنوية 2027م (1448هـ)</string>
+    <string name="nav_overview">الخطة العامة</string>
+    <string name="nav_administrations">الإدارات</string>
+    <string name="nav_departments">الأقسام</string>
+    <string name="nav_monthly_matrix">المتابعة الشهرية</string>
+    <string name="label_back">رجوع</string>
+    <string name="label_all_months">كل الأشهر</string>
+    <string name="label_all_quarters">كل الأرباع</string>
+    <string name="label_all_perspectives">كافة الأبعاد</string>
+    <string name="label_search_tasks">ابحث في الأهداف أو المبادرات أو الأنشطة...</string>
+    <string name="label_search_units">ابحث عن إدارة أو قسم...</string>
+    <string name="label_add_it_task">إضافة مهمة لـ IT</string>
+    <string name="label_no_tasks_found">لا توجد مهام مطابقة للتصفية الحالية</string>
+    <string name="label_clear_filters">إعادة ضبط التصفية</string>
+</resources>
